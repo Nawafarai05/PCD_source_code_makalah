@@ -1,0 +1,17 @@
+Degradasi,Metode,PSNR (dB),SSIM,Precision (%),Recall (%),F-Measure (%)
+bleed,1_Otsu_Raw,21.92,0.9744,86.72,100.0,92.72
+bleed,2_Restored_Otsu,22.11,0.975,86.98,100.0,92.87
+bleed,3_Restored_AdaptGauss,16.97,0.9311,71.19,99.91,83.05
+bleed,4_Restored_Sauvola,17.17,0.9366,72.11,100.0,83.73
+combined,1_Otsu_Raw,4.34,0.4012,12.46,100.0,21.99
+combined,2_Restored_Otsu,21.12,0.9674,86.37,99.58,92.44
+combined,3_Restored_AdaptGauss,9.97,0.2474,33.54,99.62,49.82
+combined,4_Restored_Sauvola,19.17,0.9478,80.46,99.65,88.99
+faded,1_Otsu_Raw,22.82,0.9773,87.98,100.0,93.41
+faded,2_Restored_Otsu,22.87,0.9774,88.03,100.0,93.44
+faded,3_Restored_AdaptGauss,17.78,0.9436,74.81,99.86,85.47
+faded,4_Restored_Sauvola,18.99,0.958,79.65,99.99,88.62
+shadow,1_Otsu_Raw,4.21,0.5664,12.11,100.0,21.45
+shadow,2_Restored_Otsu,22.82,0.9773,87.97,100.0,93.4
+shadow,3_Restored_AdaptGauss,17.28,0.937,72.6,99.89,84.0
+shadow,4_Restored_Sauvola,17.58,0.9425,73.95,100.0,84.97
