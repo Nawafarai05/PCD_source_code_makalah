@@ -1,0 +1,13 @@
+Kondisi,Filter,Precision (%),Recall (%),F1-Score (%),RPA (%)
+Clean,bilateral,95.64,30.39,44.23,67.23
+Clean,gaussian,94.2,34.42,47.71,67.97
+Clean,median,83.35,46.54,55.88,66.39
+Clean,none,71.56,56.06,57.03,67.37
+SNR_15dB,bilateral,74.81,49.84,57.43,67.66
+SNR_15dB,gaussian,56.41,59.87,55.29,68.14
+SNR_15dB,median,27.75,86.02,39.1,66.51
+SNR_15dB,none,23.87,93.26,36.57,67.07
+SNR_5dB,bilateral,61.14,59.84,55.76,66.68
+SNR_5dB,gaussian,40.53,66.29,47.93,66.99
+SNR_5dB,median,24.97,90.03,37.58,65.29
+SNR_5dB,none,22.92,91.01,35.21,66.07

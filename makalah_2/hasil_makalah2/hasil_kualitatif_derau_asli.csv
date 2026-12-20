@@ -1,0 +1,13 @@
+File,Filter,Jumlah_Onset,Kepadatan_Tepi_Canny (%),Kepadatan_Tepi_Vert (%),Rasio_Voiced_Frame (%)
+violin_far.m4a.wav,none,68,30.79,5.43,99.24
+violin_far.m4a.wav,gaussian,109,11.46,0.76,95.87
+violin_far.m4a.wav,median,77,20.26,2.9,97.8
+violin_far.m4a.wav,bilateral,118,9.41,0.4,95.26
+violin_noise.m4a.wav,none,3,31.98,7.02,99.94
+violin_noise.m4a.wav,gaussian,1,7.22,0.62,100.0
+violin_noise.m4a.wav,median,2,17.69,3.33,99.94
+violin_noise.m4a.wav,bilateral,2,5.5,0.31,100.0
+violin_reverb.m4a.wav,none,285,27.42,4.12,92.21
+violin_reverb.m4a.wav,gaussian,118,10.77,0.55,91.22
+violin_reverb.m4a.wav,median,120,19.38,2.34,92.21
+violin_reverb.m4a.wav,bilateral,56,9.08,0.28,91.15
